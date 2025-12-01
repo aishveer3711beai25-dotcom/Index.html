@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="icon" type="image/png" href="i1.png">
+    <title>Contact form</title>
+</head>
+<body>
+  <h2>Contact us</h2>
+  <form action="#" method="post">
+    <!-- Name -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <!-- Email -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+    
+    <!-- Age -->
+    <label for="age">Age:</label>
+    <input type="number" id="age" min="18" required><br><br>
+
+    <!-- Gender(radio) -->
+    <label for="gender">Male:</label>
+    <input type="radio" name="gender" value="male"><br><br>
+    <label for="gender">Female:</label> 
+    <input type="radio" name="gender" value="female"><br><br>
+
+    <!-- Hobbies(checkbox) -->
+    <label for="sports">Your favourite sports:</label><br><br>
+    <input type="checkbox" name="Cricket">
+    <label for="cricket">Cricket</label><br>
+    <input type="checkbox" name="Football">
+    <label for="Football">Football</label><br>
+    <input type="checkbox" name="Badminton">
+    <label for="badminton">Badminton</label><br>
+
+    <!-- country(dropdown) -->
+    <label for="country">Country:</label>
+    <select id="country" name="country">
+        <option value="india">India:</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option>
+        <option value="other">Other</option>
+    </select><br><br>
+
+    <!-- Message(Textarea) -->
+     <label for="message">Message</label>
+     <textarea id="message" name="message" rows="5" cols="30" placeholder="Enter your text here....." ></textarea><br><br>
+
+     <!-- Submit Button -->
+    <input type="submit" value="submit">
+  </form> 
+</body>
+</html>
